@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class CoinLog extends Model
+{
+    protected $table = 'coin_logs';
+
+    protected $fillable = [
+        'user_id',
+        'type',
+        'coins',
+        'matter',
+    ];
+}
